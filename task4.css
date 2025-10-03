@@ -1,0 +1,24 @@
+ .content{
+    text-align: center;
+    padding-top: 200px;
+    padding-right: 300px;
+    border-width: 100px;
+    border-radius: 300px;
+    background-image: -moz-repeating-linear-gradient();
+    background-image: url("img1.jpg");
+  
+  background-size: 100%;
+  background-color:white;
+  width: 400px;
+  padding: 20px;
+  margin: 40px auto 0 auto;
+  border: 3px solid wheat;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  text-align: center;
+
+
+    
+
+    
+} 
