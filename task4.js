@@ -2,7 +2,7 @@
 let a= prompt("PERSONAL DETAILS:\nENTER YOUR NAME:\n");
 let b= prompt("ENTER YOUR BIRTH YEAR:\n ");
 let c= prompt("ENTER YOUR CITY NAME:\n");
-B=Number(b)
+ let B=Number(b)
 let age=2025-B;
 if(age>18){
     alert("HELLO,"+a+"WELCOME");
